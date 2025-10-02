@@ -1,0 +1,9 @@
+{
+	"name": "nycpayroll",
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "dd19ac3d-0cac-476b-ac7c-3fdaf2caf7a1",
+		"tenantId": "f958e84a-92b8-439f-a62d-4f45996b6d07"
+	}
+}
